@@ -1,0 +1,34 @@
+[
+  {
+    "facility_id": "node_2463768911",
+    "name": "",
+    "province": "Azad Jammu & Kashmir",
+    "reasons": [
+      "name: String should have at least 2 characters"
+    ]
+  },
+  {
+    "facility_id": "way_1337870062",
+    "name": "",
+    "province": "Azad Jammu & Kashmir",
+    "reasons": [
+      "name: String should have at least 2 characters"
+    ]
+  },
+  {
+    "facility_id": "way_1338013971",
+    "name": "",
+    "province": "Azad Jammu & Kashmir",
+    "reasons": [
+      "name: String should have at least 2 characters"
+    ]
+  },
+  {
+    "facility_id": "way_1381550620",
+    "name": "",
+    "province": "Azad Jammu & Kashmir",
+    "reasons": [
+      "name: String should have at least 2 characters"
+    ]
+  }
+]
